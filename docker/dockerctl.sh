@@ -34,8 +34,6 @@ case $ARCH in
         ;; 
 esac
 
-# uncomment following line and adapt if behind a proxy
-# PROXY_URL=http://web-proxy.corp.hpecorp.net:8080/
 JUPYTER_PORT=8888
 
 while test $# -gt 0
